@@ -5,7 +5,7 @@ Código para analizar experimentos de estimulación eléctrica en larvas de pez 
 - **Comportamiento.** Videos de la cola (100 Hz) analizados con DeepLabCut. Se calcula la velocidad de un punto de la cola, se detectan los estímulos a partir de un LED que aparece en el video y se estima la **probabilidad de respuesta en función de la corriente** del estímulo.
 - **Fluorescencia.** Videos del microscopio confocal (`.czi`, Zeiss) de larvas NeuroD. Se calcula la fluorescencia media de cada frame y su variación relativa $\Delta F/F_0$.
 
-![Flujo de análisis](docs/flujo_analisis_pez_cebra.drawio.png)
+![Flujo de análisis](docs/flujo_analisis_pez_cebra.png)
 
 ## Contenido
 
