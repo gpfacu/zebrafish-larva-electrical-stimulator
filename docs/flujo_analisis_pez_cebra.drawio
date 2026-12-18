@@ -1,38 +1,38 @@
 <mxfile host="app.diagrams.net">
   <diagram name="Página-1" id="flujo">
-    <mxGraphModel dx="2634" dy="1060" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1900" pageHeight="1080" math="0" shadow="0">
+    <mxGraphModel dx="2952" dy="1509" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1900" pageHeight="1080" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
         <mxCell id="n2" parent="1" style="text;html=1;fontSize=20;fontStyle=1;align=left;verticalAlign=middle;" value="Flujo de análisis: comportamiento motriz y neuronal en larvas de pez cebra" vertex="1">
           <mxGeometry height="40" width="1200" x="10" as="geometry" />
         </mxCell>
-        <mxCell id="n3" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#bdbdbd;dashed=1;verticalAlign=top;align=left;spacingLeft=10;spacingTop=4;fontSize=14;fontStyle=1;fontColor=#555555;arcSize=3;" value="Comportamiento: cámara de comportamiento (FS = 100 Hz)" vertex="1">
+        <mxCell id="n3" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#bdbdbd;dashed=1;verticalAlign=top;align=left;spacingLeft=10;spacingTop=4;fontSize=14;fontStyle=1;fontColor=#555555;arcSize=3;" value="Comportamiento: cámara de comportamiento" vertex="1">
           <mxGeometry height="500" width="800" x="20" y="50" as="geometry" />
         </mxCell>
         <mxCell id="n4" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#bdbdbd;dashed=1;verticalAlign=top;align=left;spacingLeft=10;spacingTop=4;fontSize=14;fontStyle=1;fontColor=#555555;arcSize=3;" value="Confocal: NeuroD (≈ 6 Hz por loop)" vertex="1">
           <mxGeometry height="330" width="800" x="20" y="580" as="geometry" />
         </mxCell>
         <mxCell id="n5" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f1f8e9;strokeColor=#558b2f;strokeWidth=2;verticalAlign=top;align=left;spacingLeft=10;spacingTop=4;fontSize=15;fontStyle=1;arcSize=2;" value="analisis_datos.ipynb" vertex="1">
-          <mxGeometry height="680" width="790" x="850" y="50" as="geometry" />
+          <mxGeometry height="680" width="820" x="850" y="50" as="geometry" />
         </mxCell>
         <mxCell id="n6" parent="1" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;size=10;fillColor=#eceff1;strokeColor=#546e7a;fontSize=12;" value="&lt;b&gt;Videos de comportamiento&lt;/b&gt;&lt;br&gt;pezN-arrayM-....avi" vertex="1">
-          <mxGeometry height="90" width="190" x="40" y="230" as="geometry" />
+          <mxGeometry height="90" width="190" x="30" y="205" as="geometry" />
         </mxCell>
-        <mxCell id="n7" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#1565c0;dashed=1;fontSize=12;" value="&lt;b&gt;DeepLabCut&lt;/b&gt; (externo)&lt;br&gt;tracking de t1…t7 de la cola&lt;br&gt;&lt;i&gt;modelo entrenado aparte&lt;/i&gt;" vertex="1">
-          <mxGeometry height="90" width="210" x="290" y="95" as="geometry" />
+        <mxCell id="n7" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#1565c0;dashed=1;fontSize=12;" value="&lt;b&gt;DeepLabCut&lt;/b&gt;&lt;br&gt;tracking de la cola&lt;br&gt;&lt;i&gt;modelo entrenado aparte&lt;/i&gt;" vertex="1">
+          <mxGeometry height="60" width="150" x="280" y="125" as="geometry" />
         </mxCell>
-        <mxCell id="n8" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#1565c0;fontSize=12;" value="&lt;b&gt;detectar_estimulo.py&lt;/b&gt;&lt;br&gt;brillo medio de la ROI del LED&lt;br&gt;umbral: mediana + máx(N_SIGMAS·σ, SALTO_MINIMO)" vertex="1">
-          <mxGeometry height="110" width="210" x="290" y="300" as="geometry" />
+        <mxCell id="n8" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#1565c0;fontSize=12;" value="&lt;b&gt;detectar_estimulo.py&lt;/b&gt;&lt;br&gt;brillo medio de la ROI del LED" vertex="1">
+          <mxGeometry height="60" width="150" x="280" y="325" as="geometry" />
         </mxCell>
         <mxCell id="n9" parent="1" style="shape=document;whiteSpace=wrap;html=1;boundedLbl=1;size=0.15;fillColor=#fff9c4;strokeColor=#f9a825;fontSize=12;" value="&lt;b&gt;datos/tracker/&lt;/b&gt;&lt;br&gt;pezN-arrayM-*.csv&lt;br&gt;x, y, likelihood por frame" vertex="1">
-          <mxGeometry height="100" width="220" x="570" y="90" as="geometry" />
+          <mxGeometry height="100" width="220" x="490" y="105" as="geometry" />
         </mxCell>
         <mxCell id="n10" parent="1" style="shape=document;whiteSpace=wrap;html=1;boundedLbl=1;size=0.15;fillColor=#fff9c4;strokeColor=#f9a825;fontSize=12;" value="&lt;b&gt;datos/brillo_por_frame/&lt;/b&gt;&lt;br&gt;*_brillo.csv (frame, brillo)&lt;br&gt;*_brillo.png&lt;br&gt;resumen_eventos.csv" vertex="1">
-          <mxGeometry height="120" width="220" x="570" y="295" as="geometry" />
+          <mxGeometry height="120" width="220" x="490" y="295" as="geometry" />
         </mxCell>
         <mxCell id="n11" parent="1" style="shape=note;whiteSpace=wrap;html=1;size=14;fillColor=#fff3e0;strokeColor=#ef6c00;fontSize=12;" value="&lt;b&gt;datos/amplitudes.csv&lt;/b&gt;&lt;br&gt;escrito a mano: pez, array,&lt;br&gt;corriente (mA) de cada estímulo" vertex="1">
-          <mxGeometry height="90" width="220" x="570" y="440" as="geometry" />
+          <mxGeometry height="90" width="220" x="490" y="440" as="geometry" />
         </mxCell>
         <mxCell id="n12" edge="1" parent="1" source="n6" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeColor=#424242;fontSize=11;labelBackgroundColor=#ffffff;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="n7" value="">
           <mxGeometry relative="1" as="geometry" />
@@ -46,16 +46,16 @@
         <mxCell id="n15" edge="1" parent="1" source="n8" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeColor=#424242;fontSize=11;labelBackgroundColor=#ffffff;" target="n10" value="">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="n16" parent="1" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;size=10;fillColor=#eceff1;strokeColor=#546e7a;fontSize=12;" value="&lt;b&gt;Archivos .czi&lt;/b&gt;&lt;br&gt;del confocal Zeiss&lt;br&gt;(loops / AcquisitionBlock)" vertex="1">
+        <mxCell id="n16" parent="1" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;size=10;fillColor=#eceff1;strokeColor=#546e7a;fontSize=12;" value="&lt;b&gt;Archivos .czi&lt;/b&gt;&lt;br&gt;del confocal Zeiss" vertex="1">
           <mxGeometry height="90" width="190" x="40" y="700" as="geometry" />
         </mxCell>
         <mxCell id="n17" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#1565c0;fontSize=12;" value="&lt;b&gt;czi_a_fotos_y_videos.py&lt;/b&gt;&lt;br&gt;leer_czi: lee el .czi crudo&lt;br&gt;exporta .png / .avi" vertex="1">
           <mxGeometry height="100" width="210" x="290" y="615" as="geometry" />
         </mxCell>
-        <mxCell id="n18" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#1565c0;fontSize=12;" value="&lt;b&gt;fluorescencia_vs_tiempo.py&lt;/b&gt;&lt;br&gt;F = media de toda la imagen&lt;br&gt;F0 = percentil 10 de cada video&lt;br&gt;ΔF/F0 = 100·(F − F0)/F0" vertex="1">
+        <mxCell id="n18" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#1565c0;fontSize=12;" value="&lt;b&gt;fluorescencia_vs_tiempo.py&lt;/b&gt;&lt;br&gt;F = media de todo el frame&lt;br&gt;F0 = percentil 10 de F de cada video&lt;br&gt;ΔF/F0 = 100·(F − F0)/F0" vertex="1">
           <mxGeometry height="110" width="210" x="290" y="780" as="geometry" />
         </mxCell>
-        <mxCell id="n19" parent="1" style="shape=document;whiteSpace=wrap;html=1;boundedLbl=1;size=0.15;fillColor=#fff9c4;strokeColor=#f9a825;fontSize=12;" value="&lt;b&gt;fotos_y_videos/&lt;/b&gt;&lt;br&gt;*.png, *.avi, *_completo.avi&lt;br&gt;(para mirar, no se analizan)" vertex="1">
+        <mxCell id="n19" parent="1" style="shape=document;whiteSpace=wrap;html=1;boundedLbl=1;size=0.15;fillColor=#fff9c4;strokeColor=#f9a825;fontSize=12;" value="&lt;b&gt;fotos_y_videos/&lt;/b&gt;&lt;br&gt;*.png, *.avi, *_completo.avi&lt;br&gt;(sólo visualización)" vertex="1">
           <mxGeometry height="100" width="220" x="570" y="610" as="geometry" />
         </mxCell>
         <mxCell id="n20" parent="1" style="shape=document;whiteSpace=wrap;html=1;boundedLbl=1;size=0.15;fillColor=#fff9c4;strokeColor=#f9a825;fontSize=12;" value="&lt;b&gt;fotos_y_videos/brillo/&lt;/b&gt;&lt;br&gt;brillo.csv (video, frame, tiempo_s, F_medio, dF_F0_porc, experimento, loop, canal)&lt;br&gt;+ gráficos .png" vertex="1">
@@ -76,20 +76,20 @@
         <mxCell id="n25" edge="1" parent="1" source="n17" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeColor=#424242;fontSize=11;labelBackgroundColor=#ffffff;dashed=1;strokeColor=#1565c0;fontColor=#1565c0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="n18" value="importa leer_czi">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="n26" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#558b2f;fontSize=12;align=left;spacingLeft=8;verticalAlign=top;spacingTop=4;" value="&lt;div&gt;&lt;b style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;§2–3  Parámetros y funciones globales&lt;/b&gt;&lt;/div&gt;&lt;br&gt;&lt;b&gt;leer_amplitudes&lt;/b&gt; → AMPLITUDES, PECES&lt;br&gt;&lt;br&gt;&lt;b&gt;cargar_pez&lt;/b&gt;, por cada array:&lt;br&gt;• leer_dlc → &lt;b&gt;limpiar&lt;/b&gt; (likelihood &amp;lt; P_MIN → interpolar)&lt;br&gt;   → &lt;b&gt;serie_tramo&lt;/b&gt;: v(t) = |dr/dt| del TRAMO&lt;br&gt;• &lt;b&gt;leer_pulsos&lt;/b&gt;: inicio y fin de cada estímulo&lt;br&gt;   (mismo umbral automático; descarta detecciones a &amp;lt; T_SEP_PULSOS)&lt;br&gt;• asigna a cada pulso su amplitud&lt;br&gt;&lt;br&gt;&lt;b&gt;recortar&lt;/b&gt;: ventana [−T_ANTES, T_DESPUES] alrededor del pulso" vertex="1">
-          <mxGeometry height="225" width="330" x="870" y="90" as="geometry" />
+        <mxCell id="n26" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#558b2f;fontSize=12;align=center;spacingLeft=8;verticalAlign=middle;spacingTop=4;" value="&lt;div&gt;&lt;b style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;&lt;span style=&quot;white-space: pre;&quot;&gt;&#x9;&lt;/span&gt;§2–3  Parámetros y funciones globales&lt;/b&gt;&lt;/div&gt;&lt;br&gt;&lt;b&gt;leer_amplitudes&lt;/b&gt; → AMPLITUDES, PECES&lt;br&gt;&lt;br&gt;&lt;b&gt;cargar_pez&lt;/b&gt;, por cada array:&lt;br&gt;&lt;br&gt;&lt;div&gt;• leer_dlc → &lt;b&gt;limpiar&lt;/b&gt; (likelihood &amp;lt; P_MIN → interpolar)&lt;br&gt;   → &lt;b&gt;serie_tramo&lt;/b&gt;: v(t) = |dr/dt| del TRAMO&lt;br&gt;• &lt;b&gt;leer_pulsos&lt;/b&gt;: inicio y fin de cada estímulo&lt;br&gt;   (aplica umbral; descarta detecciones a &amp;lt; T_SEP_PULSOS)&lt;br&gt;• asigna a cada pulso su amplitud&lt;br&gt;&lt;br&gt;&lt;b&gt;recortar&lt;/b&gt;: ventana [−T_ANTES, T_DESPUES] alrededor del pulso&lt;/div&gt;" vertex="1">
+          <mxGeometry height="265" width="355" x="870" y="167.5" as="geometry" />
         </mxCell>
-        <mxCell id="n27" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#558b2f;fontSize=12;align=left;spacingLeft=8;verticalAlign=top;spacingTop=4;" value="&lt;b&gt;§4  Análisis preliminar&lt;/b&gt;&lt;br&gt;analisis_preliminar(pez): señal completa,&lt;br&gt;estímulos superpuestos por array y por amplitud" vertex="1">
-          <mxGeometry height="60" width="280" x="1285" y="80" as="geometry" />
+        <mxCell id="n27" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#558b2f;fontSize=12;align=center;spacingLeft=8;verticalAlign=middle;spacingTop=4;" value="&lt;b&gt;§4  Análisis preliminar&lt;/b&gt;&lt;br&gt;analisis_preliminar(pez): señal completa,&lt;br&gt;estímulos superpuestos por array y por amplitud" vertex="1">
+          <mxGeometry height="75" width="370" x="1280" y="117.5" as="geometry" />
         </mxCell>
-        <mxCell id="n28" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#558b2f;fontSize=12;align=left;spacingLeft=8;verticalAlign=top;spacingTop=4;" value="&lt;b&gt;§5  Suavizado, respuesta y umbral&lt;/b&gt;&lt;br&gt;• &lt;b&gt;suavizar&lt;/b&gt;: Savitzky-Golay (SUAV)&lt;br&gt;• &lt;b&gt;media_ventana&lt;/b&gt;: v media en [0, T_INT] → respuesta&lt;br&gt;• &lt;b&gt;ventanas_quietas&lt;/b&gt;: lejos de los pulsos (T_EXCLUIR), |Δv| ≤ VAR_MAX·v&lt;br&gt;• &lt;b&gt;umbral_respuesta&lt;/b&gt;: mediana + SIGMAS·1.4826·MAD (por array)&lt;br&gt;• gráficos por amplitud y velocidad media vs umbral" vertex="1">
-          <mxGeometry height="120" width="370" x="1240" y="160" as="geometry" />
+        <mxCell id="n28" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#558b2f;fontSize=12;align=center;spacingLeft=8;verticalAlign=middle;spacingTop=4;" value="&lt;b&gt;§5  Suavizado, respuesta y umbral&lt;/b&gt;&lt;br&gt;• &lt;b&gt;suavizar&lt;/b&gt;: Savitzky-Golay (SUAV)&lt;br&gt;• &lt;b&gt;media_ventana&lt;/b&gt;: v media en [0, T_INT] → respuesta&lt;br&gt;• &lt;b&gt;ventanas_quietas&lt;/b&gt;: lejos de los pulsos (T_EXCLUIR), |Δv| ≤ VAR_MAX·v&lt;br&gt;• &lt;b&gt;umbral_respuesta&lt;/b&gt;: mediana + SIGMAS·1.4826·MAD (por array)&lt;br&gt;• gráficos por amplitud y velocidad media vs umbral" vertex="1">
+          <mxGeometry height="120" width="370" x="1263" y="245" as="geometry" />
         </mxCell>
-        <mxCell id="n29" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#558b2f;fontSize=12;align=left;spacingLeft=8;verticalAlign=top;spacingTop=4;" value="&lt;b&gt;§6  Probabilidad de respuesta&lt;/b&gt;&lt;br&gt;• &lt;b&gt;tabla_respuesta&lt;/b&gt;: 1/0 por ensayo (pez, array, amplitud)&lt;br&gt;• P = responden / ensayos, error de Wilson (z)&lt;br&gt;• &lt;b&gt;respuesta_base_azar&lt;/b&gt;: P(I = 0) con N_ITER sorteos de ventanas al azar a &amp;gt; T_EXCL_AZAR de los pulsos&lt;br&gt;• &lt;b&gt;graficar_probabilidad&lt;/b&gt;" vertex="1">
-          <mxGeometry height="110" width="370" x="1240" y="390" as="geometry" />
+        <mxCell id="n29" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#558b2f;fontSize=12;align=center;spacingLeft=8;verticalAlign=middle;spacingTop=4;" value="&lt;b&gt;§6  Probabilidad de respuesta&lt;/b&gt;&lt;br&gt;• &lt;b&gt;tabla_respuesta&lt;/b&gt;: 1/0 por ensayo (pez, array, amplitud)&lt;br&gt;• P = responden / ensayos, error de Wilson (z)&lt;br&gt;• &lt;b&gt;respuesta_base_azar&lt;/b&gt;: P(I = 0) con N_ITER sorteos de ventanas al azar a &amp;gt; T_EXCL_AZAR de los pulsos&lt;br&gt;• &lt;b&gt;graficar_probabilidad&lt;/b&gt;" vertex="1">
+          <mxGeometry height="110" width="370" x="1263" y="420" as="geometry" />
         </mxCell>
         <mxCell id="n30" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#558b2f;fontSize=12;align=left;spacingLeft=8;verticalAlign=top;spacingTop=4;" value="&lt;b&gt;§7  Fluorescencia&lt;/b&gt;&lt;br&gt;• &lt;b&gt;leer_confocal&lt;/b&gt;: lee brillo.csv, separa ensayo (experimento) y trial (loop), excluye EXCLUIR_ENSAYOS&lt;br&gt;• &lt;b&gt;graficar_todos_los_trials&lt;/b&gt;" vertex="1">
-          <mxGeometry height="120" width="370" x="1240" y="580" as="geometry" />
+          <mxGeometry height="120" width="370" x="1263" y="570" as="geometry" />
         </mxCell>
         <mxCell id="n31" edge="1" parent="1" source="n9" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeColor=#424242;fontSize=11;labelBackgroundColor=#ffffff;entryX=0;entryY=0.2;entryDx=0;entryDy=0;" target="n26" value="">
           <mxGeometry relative="1" as="geometry" />
@@ -97,8 +97,13 @@
         <mxCell id="n32" edge="1" parent="1" source="n10" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeColor=#424242;fontSize=11;labelBackgroundColor=#ffffff;entryX=0;entryY=0.6;entryDx=0;entryDy=0;" target="n26" value="">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="n33" edge="1" parent="1" source="n11" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeColor=#424242;fontSize=11;labelBackgroundColor=#ffffff;entryX=0;entryY=0.9;entryDx=0;entryDy=0;" target="n26" value="">
-          <mxGeometry relative="1" as="geometry" />
+        <mxCell id="n33" edge="1" parent="1" source="n11" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeColor=#424242;fontSize=11;labelBackgroundColor=#ffffff;entryX=0.004;entryY=0.825;entryDx=0;entryDy=0;entryPerimeter=0;" target="n26" value="">
+          <mxGeometry relative="1" x="0.0387" as="geometry">
+            <Array as="points">
+              <mxPoint x="800" y="485" />
+              <mxPoint x="800" y="386.1" />
+            </Array>
+          </mxGeometry>
         </mxCell>
         <mxCell id="n34" edge="1" parent="1" source="n26" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeColor=#424242;fontSize=11;labelBackgroundColor=#ffffff;exitX=1;exitY=0.1;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="n27" value="">
           <mxGeometry relative="1" as="geometry" />
@@ -113,16 +118,16 @@
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="n38" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#fce4ec;strokeColor=#ad1457;fontSize=12;" value="Figuras de v(t) por pez:&lt;br&gt;completa, por array, por amplitud" vertex="1">
-          <mxGeometry height="90" width="170" x="1670" y="95" as="geometry" />
+          <mxGeometry height="90" width="170" x="1710" y="90" as="geometry" />
         </mxCell>
         <mxCell id="n39" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#fce4ec;strokeColor=#ad1457;fontSize=12;" value="Velocidades suavizadas y velocidad media vs umbral" vertex="1">
-          <mxGeometry height="110" width="170" x="1670" y="250" as="geometry" />
+          <mxGeometry height="110" width="170" x="1710" y="243" as="geometry" />
         </mxCell>
         <mxCell id="n40" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#fce4ec;strokeColor=#ad1457;fontSize=12;" value="&lt;b&gt;Probabilidad de respuesta vs corriente (mA)&lt;/b&gt;&lt;br&gt;con P(I = 0)" vertex="1">
-          <mxGeometry height="110" width="170" x="1680" y="420" as="geometry" />
+          <mxGeometry height="110" width="170" x="1710" y="410" as="geometry" />
         </mxCell>
         <mxCell id="n41" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#fce4ec;strokeColor=#ad1457;fontSize=12;" value="&lt;b&gt;ΔF/F0 vs tiempo&lt;/b&gt;&lt;br&gt;un panel por ensayo" vertex="1">
-          <mxGeometry height="90" width="170" x="1690" y="615" as="geometry" />
+          <mxGeometry height="90" width="170" x="1710" y="577" as="geometry" />
         </mxCell>
         <mxCell id="n42" edge="1" parent="1" source="n27" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeColor=#424242;fontSize=11;labelBackgroundColor=#ffffff;" target="n38" value="">
           <mxGeometry relative="1" as="geometry" />
@@ -136,32 +141,38 @@
         <mxCell id="n45" edge="1" parent="1" source="n30" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeColor=#424242;fontSize=11;labelBackgroundColor=#ffffff;" target="n41" value="">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="n46" parent="1" style="text;html=1;fontSize=20;fontStyle=1;align=left;verticalAlign=middle;" value="Referencias" vertex="1">
-          <mxGeometry height="30" width="200" x="40" y="930" as="geometry" />
-        </mxCell>
-        <mxCell id="n47" parent="1" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;size=10;fillColor=#eceff1;strokeColor=#546e7a;fontSize=12;" value="dato crudo" vertex="1">
-          <mxGeometry height="50" width="120" x="40" y="970" as="geometry" />
-        </mxCell>
-        <mxCell id="n48" parent="1" style="shape=note;whiteSpace=wrap;html=1;size=14;fillColor=#fff3e0;strokeColor=#ef6c00;fontSize=12;" value="dato a mano" vertex="1">
-          <mxGeometry height="50" width="120" x="180" y="970" as="geometry" />
-        </mxCell>
-        <mxCell id="n49" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#1565c0;fontSize=12;" value="script .py" vertex="1">
-          <mxGeometry height="50" width="120" x="320" y="970" as="geometry" />
-        </mxCell>
-        <mxCell id="n50" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#1565c0;dashed=1;fontSize=12;" value="programa externo" vertex="1">
-          <mxGeometry height="50" width="120" x="460" y="970" as="geometry" />
-        </mxCell>
-        <mxCell id="n51" parent="1" style="shape=document;whiteSpace=wrap;html=1;boundedLbl=1;size=0.15;fillColor=#fff9c4;strokeColor=#f9a825;fontSize=12;" value="archivo generado" vertex="1">
-          <mxGeometry height="50" width="120" x="600" y="970" as="geometry" />
-        </mxCell>
-        <mxCell id="n52" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#558b2f;fontSize=12;align=left;spacingLeft=8;verticalAlign=top;spacingTop=4;" value="sección del notebook" vertex="1">
-          <mxGeometry height="50" width="120" x="740" y="970" as="geometry" />
-        </mxCell>
-        <mxCell id="n53" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#fce4ec;strokeColor=#ad1457;fontSize=12;" value="resultado / figura" vertex="1">
-          <mxGeometry height="50" width="120" x="880" y="970" as="geometry" />
-        </mxCell>
         <mxCell id="H4_VlB28ZpsvAy8tj8vf-1" edge="1" parent="1" source="n5" style="edgeStyle=orthogonalEdgeStyle;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;innerLoopWaypoints=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;" target="n5">
           <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="QddP9fb8j2e7WxEU9BOo-5" connectable="0" parent="1" style="group" value="" vertex="1">
+          <mxGeometry height="221" width="620" x="1159" y="793" as="geometry" />
+        </mxCell>
+        <mxCell id="QddP9fb8j2e7WxEU9BOo-3" parent="QddP9fb8j2e7WxEU9BOo-5" style="rounded=0;whiteSpace=wrap;html=1;" value="" vertex="1">
+          <mxGeometry height="221" width="620" as="geometry" />
+        </mxCell>
+        <mxCell id="n46" parent="QddP9fb8j2e7WxEU9BOo-5" style="text;html=1;fontSize=20;fontStyle=1;align=left;verticalAlign=middle;" value="Referencias" vertex="1">
+          <mxGeometry height="30" width="200" x="10" y="10" as="geometry" />
+        </mxCell>
+        <mxCell id="n47" parent="QddP9fb8j2e7WxEU9BOo-5" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;size=10;fillColor=#eceff1;strokeColor=#546e7a;fontSize=12;" value="dato crudo" vertex="1">
+          <mxGeometry height="50" width="120" x="15" y="56" as="geometry" />
+        </mxCell>
+        <mxCell id="n48" parent="QddP9fb8j2e7WxEU9BOo-5" style="shape=note;whiteSpace=wrap;html=1;size=14;fillColor=#fff3e0;strokeColor=#ef6c00;fontSize=12;" value="dato a mano" vertex="1">
+          <mxGeometry height="50" width="120" x="15" y="139" as="geometry" />
+        </mxCell>
+        <mxCell id="n49" parent="QddP9fb8j2e7WxEU9BOo-5" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#1565c0;fontSize=12;" value="script .py" vertex="1">
+          <mxGeometry height="50" width="120" x="173" y="56" as="geometry" />
+        </mxCell>
+        <mxCell id="n50" parent="QddP9fb8j2e7WxEU9BOo-5" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#1565c0;dashed=1;fontSize=12;" value="programa externo" vertex="1">
+          <mxGeometry height="50" width="120" x="331" y="58" as="geometry" />
+        </mxCell>
+        <mxCell id="n51" parent="QddP9fb8j2e7WxEU9BOo-5" style="shape=document;whiteSpace=wrap;html=1;boundedLbl=1;size=0.15;fillColor=#fff9c4;strokeColor=#f9a825;fontSize=12;" value="archivo generado" vertex="1">
+          <mxGeometry height="50" width="120" x="489" y="61" as="geometry" />
+        </mxCell>
+        <mxCell id="n52" parent="QddP9fb8j2e7WxEU9BOo-5" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#558b2f;fontSize=12;align=center;spacingLeft=8;verticalAlign=middle;spacingTop=4;" value="sección del notebook" vertex="1">
+          <mxGeometry height="50" width="120" x="173" y="139" as="geometry" />
+        </mxCell>
+        <mxCell id="n53" parent="QddP9fb8j2e7WxEU9BOo-5" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#fce4ec;strokeColor=#ad1457;fontSize=12;" value="resultado / figura" vertex="1">
+          <mxGeometry height="50" width="120" x="331" y="139" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
