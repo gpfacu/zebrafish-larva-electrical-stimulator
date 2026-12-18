@@ -7,21 +7,6 @@ Código para analizar experimentos de estimulación eléctrica en larvas de pez 
 
 ![Flujo de análisis](docs/flujo_analisis_pez_cebra.png)
 
-## Contenido
-
-```
-├── analisis_datos.ipynb             análisis completo (comportamiento + fluorescencia)
-├── scripts/
-│   ├── detectar_estimulo.py         brillo del LED en cada frame -> ubicación de los estímulos
-│   ├── czi_a_fotos_y_videos.py      lee los .czi y exporta fotos (.png) y videos (.avi)
-│   └── fluorescencia_vs_tiempo.py   F y ΔF/F0 de cada video del confocal -> brillo.csv
-├── docs/
-│   ├── flujo_analisis_pez_cebra.drawio       diagrama editable (diagrams.net)
-│   └── flujo_analisis_pez_cebra.drawio.png
-├── requirements.txt
-└── datos/                           (no se sube al repositorio, salvo amplitudes.csv)
-```
-
 ## Instalación
 
 Requiere Python 3.9 o más nuevo.
