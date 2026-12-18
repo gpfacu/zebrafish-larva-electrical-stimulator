@@ -1,0 +1,17 @@
+datos/*
+!datos/amplitudes.csv
+
+*.czi
+*.czmbi
+*.avi
+*.mp4
+*.mov
+*.mkv
+
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+.DS_Store
+Thumbs.db
+desktop.ini
